@@ -13,7 +13,7 @@ O usuário escolhe um dos 25 artilheiros do Brasileirão (2001 a 2025) para ele 
 ## Como executar
 
 ```bash
-pip install pygame
+pip install pygame-ce
 python main.py
 ```
 
